@@ -35,7 +35,7 @@ Nayi image: /public/candleNight.webp  =>  src "/candleNight.webp"
 ============================================================
 */
 
-const WHATSAPP_NUMBER = '34610373144';
+const WHATSAPP_NUMBER = '+919828185001';
 
 const EXPERIENCES = [
   {

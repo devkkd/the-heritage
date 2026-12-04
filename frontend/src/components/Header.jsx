@@ -25,7 +25,7 @@ const RIGHT_LINKS = [
 ];
 
 // Book Now => WhatsApp (message pehle se likha hua)
-const WHATSAPP_NUMBER = "34610373144"; // bina + aur space ke
+const WHATSAPP_NUMBER = "+919828185001"; // bina + aur space ke
 const BOOK_MESSAGE =
   "Hello The Heritage Resort Jaipur, I would like to book a stay. Please share the availability, room options, rates and booking details.";
 const BOOK_HREF = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(BOOK_MESSAGE)}`;

@@ -38,7 +38,7 @@ mein top padding di gayi hai.
 ============================================================
 */
 
-const WHATSAPP_NUMBER = '34610373144';
+const WHATSAPP_NUMBER = '+919828185001';
 
 const DETAILS = {
   whatsapp: ' +919828185001',

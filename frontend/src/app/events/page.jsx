@@ -40,7 +40,7 @@ WhatsApp: WHATSAPP_NUMBER ko real number se replace karo
 ============================================================
 */
 
-const WHATSAPP_NUMBER = '34610373144';
+const WHATSAPP_NUMBER = '+919828185001';
 
 const EVENTS = [
   {

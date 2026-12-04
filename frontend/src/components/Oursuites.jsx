@@ -23,7 +23,7 @@ const monaSans = Mona_Sans({
    WHATSAPP_NUMBER: country code ke saath, bina + / space / hyphen.
    Example (India): 919876543210
    ============================================================ */
-const WHATSAPP_NUMBER = "34610373144";
+const WHATSAPP_NUMBER = "+919828185001";
 const AUTO_SCROLL_MS = 3500; // har card kitni der baad aage badhe
 const SECTION_LABEL = "OUR SUITES";
 const SECTION_TITLE = "DISCOVER OUR RESPLENDENT HERITAGE SUITES";

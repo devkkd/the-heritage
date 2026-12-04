@@ -21,7 +21,7 @@ const monaSans = Mona_Sans({
    Country code ke saath daalo. +, space, bracket, hyphen mat lagana.
    Example (India): 919876543210
    ============================================================ */
-const WHATSAPP_NUMBER = "34610373144";
+const WHATSAPP_NUMBER = "+919828185001";
 
 /* ============================================================
    DESKTOP IMAGES
