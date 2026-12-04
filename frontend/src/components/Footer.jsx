@@ -39,11 +39,11 @@ const LINK_COLS = [
   ],
 ];
 
-const PHONE_LABEL = "+91 81350 41323";
-const PHONE_HREF = "tel:+918135041323";
+const PHONE_LABEL = " +919828185001";
+const PHONE_HREF = "tel:+919828185001";
 
-const WA_LABEL = "+34 610 37 31 44";
-const WA_HREF = "https://wa.me/34610373144";
+const WA_LABEL = "+919828185001";
+const WA_HREF = "https://wa.me/919828185001";
 
 const CSS = `
 .ft,
@@ -325,7 +325,7 @@ const CSS = `
 /* CONTACT HEADING */
 
 .ft-contact-grid .ft-h {
-  grid-column: 1 / span 2;
+  grid-column:  / span 2;
 
   margin: 0;
 

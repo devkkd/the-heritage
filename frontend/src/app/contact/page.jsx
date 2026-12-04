@@ -41,8 +41,8 @@ mein top padding di gayi hai.
 const WHATSAPP_NUMBER = '34610373144';
 
 const DETAILS = {
-  whatsapp: '+34 610373144',
-  phone: '+91 8135041323',
+  whatsapp: ' +919828185001',
+  phone: ' +919828185001',
   address: 'The Heritage Resorts, Jaisinghpura Road, Bhakrota, Jaipur',
   instagram: '@thrjaipur',
 };
